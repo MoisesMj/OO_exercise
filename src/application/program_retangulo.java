@@ -1,9 +1,12 @@
 package application;
+
+import entities.entities_retangulo;
+
 import java.util.Locale;
 import java.util.Scanner;
-import entities.entities_retangulo;
+
 public class program_retangulo {
-    public static void  main (String[] args){
+    static void main(String[] args) {
 
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
