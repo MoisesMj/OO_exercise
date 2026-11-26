@@ -1,15 +1,14 @@
 package application;
-import java.awt.geom.Area;
 import java.util.Locale;
 import java.util.Scanner;
-import entities.products;
-public class program {
+import entities.entities_retangulo;
+public class program_retangulo {
     public static void  main (String[] args){
 
         Locale.setDefault(Locale.US);
         Scanner sc = new Scanner(System.in);
 
-        products rect = new products();
+        entities_retangulo rect = new entities_retangulo();
 
         System.out.println("Enter reactangle wigh and weight:");
         rect.widht = sc.nextDouble();

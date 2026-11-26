@@ -1,6 +1,6 @@
 package entities;
 
-public class products {
+public class entities_retangulo {
     public double widht;
     public double height;
 
