@@ -1,7 +1,5 @@
 package application;
-
 import entities.entities_retangulo;
-
 import java.util.Locale;
 import java.util.Scanner;
 
